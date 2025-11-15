@@ -1,0 +1,68 @@
+<!--?php
+session_start();
+if (!isset($_SESSION['user_id'])) {
+    header("Location: login.php");
+    exit();
+}
+include 'db_connect.php';
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $title = $_POST['title'];
+    $description = $_POST['description'];
+    $starting_price = $_POST['starting_price'];
+    $end_time = $_POST['end_time'];
+    $image = $_FILES['image']['name'];
+    
+    move_uploaded_file($_FILES['image']['tmp_name'], "uploads/" . $image);
+
+    $sql = "INSERT INTO auctions (title, description, current_price, end_time, image, seller_id) 
+            VALUES ('$title', '$description', '$starting_price', '$end_time', '$image', '{$_SESSION['user_id']}')";
+    $conn->query($sql);
+
+    header("Location: browse-auctions.php");
+}
+?-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Item - Auction Platform</title>
+  <link rel="stylesheet" href="css/sellItem.css">
+</head>
+<body>
+  <header>
+    <h1>Sell an Item</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="myBids.html">My Bids</a>
+      <a href="sellItem.html">Sell</a>
+      <a href="logout.php">Logout</a>
+    </nav>
+    <script src="scripts/navbar.js"></script>
+  </header>
+  <main>
+    <form action="sell-process.php" method="POST" enctype="multipart/form-data">
+      <label for="title">Item Title:</label>
+      <input type="text" id="title" name="title" required>
+      
+      <label for="description">Description:</label>
+      <textarea id="description" name="description" required></textarea>
+      
+      <label for="starting-bid">Starting Bid (USD):</label>
+      <input type="number" id="starting-bid" name="starting_bid" required>
+      
+      <label for="image">Upload Image:</label>
+      <input type="file" id="image" name="image" accept="image/*" required>
+      
+      <button type="submit">List Item</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2024 Secure Auction Platform. All rights reserved.</p>
+  </footer>
+  <script src="scripts/sellItem.js"></script>
+</body>
+</html>

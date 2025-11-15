@@ -1,0 +1,65 @@
+<?php
+session_start();
+if (!isset($_SESSION['admin'])) {
+    header("Location: login.php");
+    exit();
+}
+include 'db_connect.php';
+
+$feedbacks = $conn->query("SELECT * FROM feedback ORDER BY created_at DESC");
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Feedback</title>
+  <link rel="stylesheet" href="adminFeedback.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Feedback Panel</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="adminDashboard.html">Dashboard</a></li>
+        <li><a href="adminFeedback.html">Feedback</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>User Feedback</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Message</th>
+            <th>Date</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>John Doe</td>
+            <td>Great platform! Keep it up.</td>
+            <td>2024-11-20</td>
+            <td><button>Reply</button></td>
+          </tr>
+          <tr>
+            <td>Jane Smith</td>
+            <td>Encountered an issue with payments.</td>
+            <td>2024-11-22</td>
+            <td><button>Reply</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2024 Secure Auction Platform. Admin Feedback Panel</p>
+  </footer>
+  <script src="scripts/adminFeedback.js"></script>
+</body>
+</html>

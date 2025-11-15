@@ -1,0 +1,113 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa; /* Light background */
+    color: #2C3E50; /* Dark text */
+  }
+  
+  /* Header Styling */
+  header {
+    background-color: #2C3E50; /* Dark Blue */
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+  
+  /* Navigation Bar */
+  .nav-links {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    gap: 15px;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+  }
+  
+  .nav-links a:hover {
+    background-color: #1A252F;
+  }
+  
+  /* Item Details Section */
+  .item-details {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .item-image {
+    flex: 1;
+    max-width: 300px;
+    height: auto;
+    margin-right: 20px;
+  }
+  
+  .item-info {
+    flex: 2;
+  }
+  
+  .item-info h2 {
+    color: #2C3E50;
+    margin-bottom: 10px;
+  }
+  
+  .item-info p {
+    margin: 8px 0;
+  }
+  
+  form {
+    margin-top: 20px;
+  }
+  
+  form label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #2C3E50;
+    border-radius: 5px;
+  }
+  
+  form button {
+    background-color: #2C3E50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  form button:hover {
+    background-color: #1A252F;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+  }
+  

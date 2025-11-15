@@ -1,0 +1,45 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #2C3E50;
+  }
+  
+  /* Header */
+  header {
+    background-color: #2C3E50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+  }
+  a{
+    color: bisque;
+  }
+  /* Main Section */
+  main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  section h2 {
+    color: #2C3E50;
+    margin-bottom: 10px;
+  }
+  
+  section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }

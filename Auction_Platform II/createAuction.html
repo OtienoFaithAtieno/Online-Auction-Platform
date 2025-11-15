@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Auction </title>
+  <link rel="stylesheet" href="css/createAuction.css">
+</head>
+<body>
+  <header>
+    <h1>Create Auction</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="myBids.html">My Bids</a></li>
+        <li><a href="sellItem.html">Sell</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+    <script src="scripts/navbar.js"></script>
+  </header>
+  <main>
+    <form action="create-auction-process.php" method="POST" enctype="multipart/form-data">
+      <label for="title">Item Title:</label>
+      <input type="text" id="title" name="title" required>
+      
+      <label for="description">Description:</label>
+      <textarea id="description" name="description" required></textarea>
+      
+      <label for="starting-price">Starting Price (USD):</label>
+      <input type="number" id="starting-price" name="starting_price" required>
+      
+      <label for="end-date">End Date & Time:</label>
+      <input type="datetime-local" id="end-date" name="end_date" required>
+      
+      <label for="image">Upload Image:</label>
+      <input type="file" id="image" name="image" accept="image/*" required>
+      
+      <button type="submit">Create Auction</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2024 Secure Auction Platform. All rights reserved.</p>
+  </footer>
+</body>
+</html>

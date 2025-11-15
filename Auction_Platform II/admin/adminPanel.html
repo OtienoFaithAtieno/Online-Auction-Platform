@@ -1,0 +1,58 @@
+<?php
+session_start();
+if (!isset($_SESSION['admin'])) {
+    header("Location: login.php");
+    exit();
+}
+include 'db_connect.php';
+
+$auctions = $conn->query("SELECT * FROM auctions ORDER BY created_at DESC");
+$users = $conn->query("SELECT * FROM users");
+$feedbacks = $conn->query("SELECT * FROM feedback");
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="adminPanel.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Panel</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="adminDashboard.html">Dashboard</a></li>
+        <li><a href="adminFeedback.html">Feedback</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="admin-controls">
+      <h2>Admin Controls</h2>
+      <div class="card">
+        <h3>Manage Users</h3>
+        <p>View, edit, or delete user accounts.</p>
+        <button>Manage Users</button>
+      </div>
+      <div class="card">
+        <h3>Manage Auctions</h3>
+        <p>Monitor active auctions and resolve disputes.</p>
+        <button>Manage Auctions</button>
+      </div>
+      <div class="card">
+        <h3>View Reports</h3>
+        <p>Analyze platform usage and generate reports.</p>
+        <button>View Reports</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2024 Secure Auction Platform. Admin Panel</p>
+  </footer>
+  <script src="scripts/adminPanel.js"></script>
+</body>
+</html>

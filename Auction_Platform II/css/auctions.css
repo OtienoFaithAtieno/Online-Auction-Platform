@@ -1,0 +1,92 @@
+/* General Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa; /* Light background */
+    color: #2C3E50; /* Dark text */
+  }
+  
+  /* Header */
+  header {
+    background-color: #2C3E50; /* Dark blue */
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  header h1 {
+    margin: 0;
+  }
+  
+  header nav {
+    margin-top: 10px;
+  }
+  
+  header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+  }
+  
+  header nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Auction Grid */
+  .auction-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  /* Auction Card */
+  .auction-card {
+    background-color: white;
+    border: 1px solid #2C3E50;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .auction-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+  .auction-card h3 {
+    color: #2C3E50;
+    margin: 10px 0;
+  }
+  
+  .auction-card p {
+    color: #34495E;
+    margin: 10px 0;
+  }
+  
+  .auction-card button {
+    background-color: #2C3E50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+  }
+  
+  .auction-card button:hover {
+    background-color: #1A252F;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #2C3E50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }

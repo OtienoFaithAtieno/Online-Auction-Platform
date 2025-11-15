@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout </title>
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+  <header>
+    <h1>Checkout</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="myBids.html">My Bids</a></li>
+        <li><a href="sellItem.html">Sell</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+    <script src="scripts/navbar.js"></script>
+  </header>
+  <main>
+    <section>
+      <h2>Order Summary</h2>
+      <p>Item Name: [Item Name]</p>
+      <p>Total Amount: $[Amount]</p>
+    </section>
+    <section>
+      <h2>Payment Details</h2>
+      <form action="process-payment.php" method="POST">
+        <label for="card-number">Card Number:</label>
+        <input type="text" id="card-number" name="card_number" required>
+
+        <label for="expiry-date">Expiry Date:</label>
+        <input type="text" id="expiry-date" name="expiry_date" placeholder="MM/YY" required>
+
+        <label for="cvv">CVV:</label>
+        <input type="text" id="cvv" name="cvv" required>
+
+        <button type="submit">Complete Payment</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2024 Secure Auction Platform. All rights reserved.</p>
+  </footer>
+  <script src="scripts/payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <header>
+    <h1>User Dashboard</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="myBids.html">My Bids</a></li>
+        <li><a href="sellItem.html">Sell</a></li>
+        <li><a href="logout.php">Logout</a></li>
+      </ul>
+    </nav>
+    <script src="scripts/navbar.js"></script>
+  </header>
+  <main>
+    <section>
+      <h2>Welcome, [User's Name]</h2>
+      <p>Here’s an overview of your activity:</p>
+      <ul>
+        <li><strong>Active Bids:</strong> 5</li>
+        <li><strong>Items Sold:</strong> 3</li>
+        <li><strong>Pending Auctions:</strong> 2</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Your Auctions</h2>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Status</th>
+          <th>Highest Bid</th>
+          <th>End Time</th>
+        </tr>
+        <tr>
+          <td>Item 1</td>
+          <td>Active</td>
+          <td>$100</td>
+          <td>December 5, 2024</td>
+        </tr>
+        <!-- Add more rows dynamically -->
+      </table>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2024 Secure Auction Platform. All rights reserved.</p>
+  </footer>
+</body>
+</html>
